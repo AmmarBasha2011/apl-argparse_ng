@@ -1,0 +1,20 @@
+{
+  "name": "argparse_ng",
+  "package": "argparse-ng",
+  "version": "1.0.0",
+  "title": "مكتبة argparse_ng للغة APL",
+  "description": "مكتبة argparse_ng للغة APL. كلمات عربية للغة APL تلف حزمة argparse_ng.",
+  "entry": "argparse_ng_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "argparse-ng"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "argparse_ng"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-argparse_ng"
+}
