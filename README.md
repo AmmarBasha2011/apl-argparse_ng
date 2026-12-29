@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة argparse_ng للغة APL
 
 مكتبة argparse_ng للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `argparse_ng`.
